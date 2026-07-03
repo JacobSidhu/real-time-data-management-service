@@ -1,0 +1,6 @@
+{
+"id" : "b2bfe236-c738-4916-9015-ce47d49d888f",
+"canFly" : true,
+"name" : "Hello World",
+"colors":["black","white","blue","grey"]
+}
